@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#11161e"/>
+  <rect x="180" y="210" width="600" height="54" rx="16" fill="#9d7552"/>
+  <rect x="210" y="264" width="540" height="30" rx="12" fill="#7e5f43"/>
+  <rect x="220" y="294" width="32" height="190" rx="8" fill="#c7ccd4"/>
+  <rect x="708" y="294" width="32" height="190" rx="8" fill="#c7ccd4"/>
+  <rect x="320" y="294" width="28" height="190" rx="8" fill="#c7ccd4"/>
+  <rect x="612" y="294" width="28" height="190" rx="8" fill="#c7ccd4"/>
+  <rect x="305" y="172" width="350" height="28" rx="14" fill="#c38d61" opacity="0.55"/>
+  <text x="268" y="390" fill="#eef3fa" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700">Навчальний стіл</text>
+</svg>

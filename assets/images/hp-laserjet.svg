@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <rect width="960" height="640" fill="#0f141c"/>
+  <rect x="250" y="130" width="460" height="120" rx="18" fill="#2d394c"/>
+  <rect x="210" y="240" width="540" height="210" rx="24" fill="#d8dee7"/>
+  <rect x="260" y="285" width="440" height="110" rx="14" fill="#202938"/>
+  <rect x="290" y="150" width="380" height="70" rx="12" fill="#eef3fa"/>
+  <rect x="340" y="455" width="280" height="42" rx="12" fill="#adb7c5"/>
+  <circle cx="655" cy="350" r="18" fill="#2f6feb"/>
+  <text x="300" y="390" fill="#f4f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">HP LaserJet</text>
+</svg>
